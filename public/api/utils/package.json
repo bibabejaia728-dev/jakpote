@@ -1,0 +1,9 @@
+{
+  "name": "auto-hls-clappr",
+  "version": "1.0.0",
+  "main": "api/stream.js",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12"
+  }
+}
